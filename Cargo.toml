@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "algebra",
+    "bench-utils",
+    "crypto",
+    "poly-iops",
+    "utils",
+    "zei_api",
+]
+exclude = ["vendor/bulletproofs"]

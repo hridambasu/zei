@@ -1,0 +1,13 @@
+# Build output
+/target
+**/target
+**/*.rs.bk
+
+# Generated public parameters (recreated by the tests / gen-params)
+zei_api/data/*.bin
+
+# Editors and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
